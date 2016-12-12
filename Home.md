@@ -21,7 +21,9 @@ ACA Engine user documentation
   1. [[Response Tokenisation]]
   1. [[Logging and Security]]
   1. [[Devices connecting to engine]]
-1. [[Extending the REST API]]
+1. [[Engine API]]
+  1. [[Extending the API]]
+  1. [[Configuring Email]] - for sending emails
 1. [[User Interface Creation]]
 1. [[Production deployment]]
 
@@ -30,4 +32,3 @@ ACA Engine user documentation
 
 * [[Resiliency Strategy|High Availability]] - how we implement High Availability
 * [Internal Dataflow](https://docs.google.com/a/advancedcontrol.com.au/document/d/1cxFOAPT4Z0ltUZBn1uM5_EJ4Z6l_rCCIjbYUWvoz0to/edit?usp=sharing) - Data models and class interaction at a high level
-* [Configuring Email] - for sending emails
