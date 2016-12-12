@@ -36,3 +36,7 @@ config.action_mailer.smtp_settings = {
   authentication:   	'plain',
   enable_starttls_auto: true  }
 ```
+
+## Testing
+
+[Previewing Emails](http://edgeguides.rubyonrails.org/action_mailer_basics.html#previewing-emails)
