@@ -48,9 +48,7 @@ Or using [futures](https://msdn.microsoft.com/en-us/library/ff963556.aspx) call 
 
 ```ruby
 response = system[:Display].firmware_version.value
-
 # OR
-
 response = co system[:Display].firmware_version
 ```
 
