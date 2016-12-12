@@ -44,6 +44,16 @@ system[:Display].firmware_version.then do |version|
 end
 ```
 
+Or using [futures](https://msdn.microsoft.com/en-us/library/ff963556.aspx) call `.value` or the `co` routine with a promise
+
+```ruby
+response = system[:Display].firmware_version.value
+
+# OR
+
+response = co system[:Display].firmware_version
+```
+
 If you want to communicate with a driver in another system you need to know the system id or system name of that system.
 
 * By ID: `systems('sys_1-10A')[:Display]`
