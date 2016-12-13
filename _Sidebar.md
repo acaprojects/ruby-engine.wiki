@@ -8,7 +8,6 @@
   1. [[Troubleshooting and Debugging]]
 1. [[Setting up a Development Environment]]
   1. [[Software requirements]]
-  1. [[Setting up your environment]]
   1. [[Running the development system]]
 1. [[Module Development]]
   1. [[Driver Discovery]]
