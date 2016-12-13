@@ -22,3 +22,29 @@ Windows users will additionally require:
 - If using jRuby then [GCC](http://win-builds.org/stable/) is also required
   - Setup the paths as described on the gcc page
   - Add required environmental variable `set LIBRARY_PATH=X:\win-builds-64\lib;X:\win-builds-64\x86_64-w64-mingw32\lib`
+
+
+## Couchbase and ElasticSearch
+
+* Couchbase is the persistent source of truth in the system
+* ElasticSearch is not a critical component and is only used for management
+* ElasticSearch data is pulled directly from Couchbase - it is safe to delete ElasticSearch indexes
+* Couchbase can be live updated with minimal disruption to a running system
+
+### Basic Setup
+
+1. Install Couchbase and create a new cluster
+1. Download ElasticSearch and install the following plugins / helpers
+  1. https://github.com/mobz/elasticsearch-head 
+  1. https://github.com/couchbaselabs/elasticsearch-transport-couchbase
+1. Configure ElasticSearch transport Couchbase
+  * https://github.com/acaprojects/ruby-engine/blob/master/db/elasticsearch.yml
+1. Configure ElasticSearch
+  * Apply the template: https://github.com/acaprojects/ruby-engine/blob/master/db/es_template.json
+  * Go here for a more [detailed guide](https://github.com/acaprojects/ruby-engine/tree/master/db) on performing these operations
+1. XDCR (cross datacenter replicate) the data from Couchbase to ElasticSearch
+  * http://developer.couchbase.com/documentation/server/4.5/xdcr/xdcr-create.html
+  * See the ElasticSearch transport Couchbase git repo for more configuration details
+
+
+
