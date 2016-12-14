@@ -1,11 +1,5 @@
 
-1. [[Managing Systems]]
-1. [[Managing Devices]]
-1. [[Managing Drivers]]
-1. [[Managing Zones]]
-1. [[Using Metrics]]
-1. [[Managing Users]]
-1. [[Troubleshooting and Debugging]]
+Please see our [User Manual](https://docs.google.com/document/d/1v4LszctaBh7CA34LYXKcMjogQ5enJraHsOv887BMe_Q/edit?usp=sharing) for more details
 
 
 ## Key Concepts
