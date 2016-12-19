@@ -9,7 +9,7 @@ There are 3 primary components:
 
 1. [Ruby Installation](https://www.ruby-lang.org/en/documentation/installation/)
 1. [Libuv](http://docs.libuv.org/en/v1.x/) installation requires [python 2.x](http://www.python.org/getit/) to be installed and available on the PATH
-1. If the following commands succeed then the setup is complete
+1. If the following commands succeed then the core ruby dependencies are installed
   1. `gem install bundler`
   1. `gem install rails`
   1. `gem install libuv`
