@@ -2,7 +2,7 @@ Most API requests are authorised via OAuth2 as implemented by the [doorkeeper-ge
 
 Authentication is implemented via [omniauth](https://github.com/omniauth/omniauth) allowing single sign on from a [number of sources](https://github.com/omniauth/omniauth/wiki/List-of-Strategies)
 
-Engine assumes it is mounted on the root of a domain at: `/control`
+Most Engine interfaces assume it is mounted on the root of a domain at: `/control`
 
 
 ## Core Routes
