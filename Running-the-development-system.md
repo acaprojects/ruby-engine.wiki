@@ -20,8 +20,9 @@ You can either clone our existing Application Template or follow the guide below
 rails new ./engine-app --skip-active-record --skip-puma --skip-sprockets --skip-action-cable --skip-javascript --skip-turbolinks --api
 ```
 
-This will build an empty rails application called EngineApp
-You’ll need to add the following projects to the Gemfile:
+This will build an cut down, API only, rails application called EngineApp (we primarily use Angular for user interfaces)
+
+You’ll then need to add the following projects to the Gemfile:
 
 ```ruby
 gem 'spider-gazelle', '~> 3.0'
