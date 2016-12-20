@@ -1,0 +1,69 @@
+ACA Engine is a [Rails Engine](http://guides.rubyonrails.org/engines.html) meaning it is not standalone and requires a Rails application to run.
+
+
+## Prepare your Rails Application
+
+This is a basic guide to how to setup your Rails application.
+You can either clone our existing Application Template or follow the guide below.
+
+
+### Control Application Template
+
+1. `git clone ` (TODO:: Upload a template)
+1. `bundle update` (to install dependencies)
+1. `bundle exec sg` (to run control)
+
+
+### Setup and Control App from scratch
+
+```bash
+rails new ./engine-app --skip-active-record --skip-puma --skip-sprockets --skip-action-cable --skip-javascript --skip-turbolinks --api
+```
+
+This will build an empty rails application called EngineApp
+You’ll need to add the following projects to the Gemfile:
+
+```ruby
+gem 'spider-gazelle', '~> 3.0'
+
+# TODO:: we should package these up as GEMS? Probably only ruby-engine
+gem 'orchestrator', path: '../ruby-engine'
+gem 'aca-device-modules', path: '../aca-device-modules'
+
+# Our Database Adapter
+gem 'couchbase-orm'
+
+# Authentication
+gem 'doorkeeper-couchbase'
+gem 'coauth', github: 'QuayPay/coauth', branch: 'couchbase-orm'
+```
+
+Then you’ll have to configure where you would like to mount orchestrator.
+Edit: `./config/routes.rb`
+
+```ruby
+mount Orchestrator::Engine => "/control", as: "control"
+```
+
+You’ll need some couchbase configuration data too:
+
+```bash
+rails generate couchbase:config
+```
+
+Add STDOUT logging to the development environment: `./config/environments/development.rb`
+
+```ruby
+logger           = ActiveSupport::Logger.new(STDOUT)
+logger.formatter = config.log_formatter
+config.logger = ActiveSupport::TaggedLogging.new(logger)
+```
+
+Omniauth needs to be configured: `./config/initializers/omniauth.rb` (with a session store configured)
+
+```ruby
+Rails.application.config.session_store :cookie_store, key: '_engine_app_session'
+Rails.application.config.middleware.use OmniAuth::Builder do
+    provider :developer unless Rails.env.production?
+end
+```
