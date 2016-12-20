@@ -1,4 +1,4 @@
-ACA Engine is a [Rails Engine](http://guides.rubyonrails.org/engines.html) meaning it is not standalone and requires a Rails application to run.
+ACA Engine is a [Rails Engine](http://guides.rubyonrails.org/engines.html) meaning it is not standalone and requires a Rails application to run. This allows you the maximum flexibility to extend the functionality provided by Engine with your own APIs.
 
 
 ## Prepare your Rails Application
@@ -67,3 +67,5 @@ Rails.application.config.middleware.use OmniAuth::Builder do
     provider :developer unless Rails.env.production?
 end
 ```
+
+You are now ready to perform steps 2 and 3 of the control template instructions
