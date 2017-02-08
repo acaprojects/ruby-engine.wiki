@@ -2,6 +2,8 @@ There are 3 primary components:
 
 1. Engine Application ([Ruby based](https://www.ruby-lang.org/))
 2. Database ([Couchbase](http://www.couchbase.com/))
+   * Versions 3.x and 4.x are supported
+   * For OSX developers 3.x works on Sierra
 3. Search Engine ([ElasticSearch](https://www.elastic.co/))
 
 
