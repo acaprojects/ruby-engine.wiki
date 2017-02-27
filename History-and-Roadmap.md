@@ -42,7 +42,7 @@ Improved reactors, database adaptors and more flexible multi-node scaling.
 
 ## ACA Engine Next
 
-Multi-process and make use of compiled code without compromising our goal of live updates.
+Multi-process and make use of compiled code without compromising live updates.
 
 * Language: Ruby and [Crystal Lang](https://crystal-lang.org/)
 * Database: Couchbase + ElasticSearch OR Couchbase Lite Core
