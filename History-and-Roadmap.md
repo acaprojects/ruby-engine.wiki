@@ -8,7 +8,7 @@ No official release. Was designed to support all the .NET supported languages, i
 * Thread pool with queues and job stealing
 * Language: .NET Framework and Silverlight
 
-## ACA Control V1 (2012 - 2014)
+## ACA Control (2012 - 2014)
 
 First commercial release. Proved the model and highlighted limitations
 
@@ -17,9 +17,9 @@ First commercial release. Proved the model and highlighted limitations
 * Authentication: LDAP
 * Language: Ruby
 
-![system list](https://cloud.githubusercontent.com/assets/368013/23350492/04e5fd1e-fd0f-11e6-89c1-d98541b97228.png)
-
 ![web console](https://cloud.githubusercontent.com/assets/368013/23350501/150b4d48-fd0f-11e6-889c-bae4b3496803.png)
+
+![system list](https://cloud.githubusercontent.com/assets/368013/23350492/04e5fd1e-fd0f-11e6-89c1-d98541b97228.png)
 
 ACA Control drivers would run on ACA Engine, however there was no direct data migration.
 
