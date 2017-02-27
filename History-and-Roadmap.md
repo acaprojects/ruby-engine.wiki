@@ -23,7 +23,7 @@ First commercial release. Proved the model and highlighted limitations
 
 ACA Control drivers would run on ACA Engine, however there was no direct data migration.
 
-## ACA Engine V1 (2014 - 2018)
+## ACA Engine v1 (2014 - 2018)
 
 Current release. Re-architectured for performance and scalability.
 
@@ -44,7 +44,7 @@ Current release. Re-architectured for performance and scalability.
 
 Engine V1 and V2 are 100% compatible at both a driver and database level.
 
-## ACA Engine V2 (2017 - ...)
+## ACA Engine v2 (2017 - ...)
 
 Improved reactors, database adaptors and more flexible multi-node scaling, among other features.
 
