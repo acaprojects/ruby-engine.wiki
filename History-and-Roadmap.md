@@ -36,21 +36,23 @@ Current release. Re-architectured for performance and scalability.
 
 ![live debug console](https://cloud.githubusercontent.com/assets/368013/23350514/2eb35d9e-fd0f-11e6-8151-c17944c6e0a4.png)
 
-### Metrics Release 1.1
+### Metrics and Triggers Release 1.5 (2016)
 
+<img width="1372" alt="metrics tab" src="https://cloud.githubusercontent.com/assets/368013/23350552/75eae1f0-fd0f-11e6-8999-5985c76e1d96.png">
 
+<img width="1248" alt="triggers" src="https://cloud.githubusercontent.com/assets/368013/23350590/b0b57d04-fd0f-11e6-894a-b54aa1eb3865.png">
 
 Engine V1 and V2 are 100% compatible at both a driver and database level.
 
 ## ACA Engine V2 (2017 - ...)
 
-Improved reactors, database adaptors and more flexible multi-node scaling.
+Improved reactors, database adaptors and more flexible multi-node scaling, among other features.
 
 * Reactor per CPU core + first class [fibers](https://en.wikipedia.org/wiki/Fiber_(computer_science))
   * Thread pool remains only as a tool for drivers
 * Database: Couchbase + ElasticSearch OR [Couchbase Lite Core](https://github.com/couchbase/couchbase-lite-core)
 * Authentication: [*any](https://github.com/omniauth/omniauth/wiki/List-of-Strategies)
-* Language: Ruby
+* Language: Ruby (with jRuby and Rubinius support)
 
 ## ACA Engine Next
 
