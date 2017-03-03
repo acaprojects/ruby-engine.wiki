@@ -10,7 +10,7 @@ No official release. Was designed to support all the .NET supported languages, i
 
 ## ACA Control (2012 - 2014)
 
-First commercial release. Proved the model and highlighted limitations
+First commercial release. Proved the model and highlighted limitations of the then design
 
 * Single reactor thread + thread pool
 * Database: SQLServer, PostgreSQL or MySQL
