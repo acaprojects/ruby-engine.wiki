@@ -6,6 +6,8 @@ ACA Engine is a [Rails Engine](http://guides.rubyonrails.org/engines.html) meani
 This is a basic guide to how to setup your Rails application.
 You can either clone our existing Application Template or follow the guide below.
 
+NOTE:: Rails 5 includes Spring, which is meant to improve load times however I find it loads old versions of code during development, leading to very weird bugs. I recommend disabling it: `export DISABLE_SPRING=1`
+
 
 ### Control Application Template
 
