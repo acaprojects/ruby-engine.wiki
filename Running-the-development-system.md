@@ -17,6 +17,7 @@ NOTE:: Rails 5 includes Spring, which is meant to improve load times however I f
 1. `cd ruby-engine-app`
 1. `bundle update` (to install dependencies)
 1. `rails migrate:nodes` (ensures basic DB configuration is in place)
+1. `export DISABLE_SPRING=1`
 1. `bundle exec sg` (to run the application)
 
 
