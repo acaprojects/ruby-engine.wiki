@@ -13,7 +13,7 @@ NOTE:: Rails 5 includes Spring, which is meant to improve load times however I f
 
 1. `git clone https://github.com/acaprojects/ruby-engine.git`
 1. `git clone https://github.com/advancedcontrol/aca-device-modules.git`
-1. `git clone https://github.com/acaprojects/ruby-engine-app`
+1. `git clone https://github.com/acaprojects/ruby-engine-app.git`
 1. `cd ruby-engine-app`
 1. `bundle update` (to install dependencies)
 1. `rails migrate:nodes` (ensures basic DB configuration is in place)
