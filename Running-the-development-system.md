@@ -11,9 +11,13 @@ NOTE:: Rails 5 includes Spring, which is meant to improve load times however I f
 
 ### Control Application Template
 
-1. `git clone ` (TODO:: Upload a template)
+1. `git clone https://github.com/acaprojects/ruby-engine.git`
+1. `git clone https://github.com/advancedcontrol/aca-device-modules.git`
+1. `git clone https://github.com/acaprojects/ruby-engine-app`
+1. `cd ruby-engine-app`
 1. `bundle update` (to install dependencies)
-1. `bundle exec sg` (to run control)
+1. `rails migrate:nodes` (ensures basic DB configuration is in place)
+1. `bundle exec sg` (to run the application)
 
 
 ### Setup and Control App from scratch
