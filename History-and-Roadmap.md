@@ -30,7 +30,7 @@ Current release. Re-architectured for performance and scalability.
 * Reactor per CPU core + thread pool
 * Database: Couchbase + ElasticSearch
 * Authentication: [*any](https://github.com/omniauth/omniauth/wiki/List-of-Strategies)
-* Language: Ruby
+* Language: Ruby and jRuby
 
 ### Initial Release 1.0
 
@@ -52,7 +52,7 @@ Improved reactors, database adaptors and more flexible multi-node scaling, among
   * Thread pool remains only as a tool for drivers
 * Database: Couchbase + ElasticSearch OR [Couchbase Lite Core](https://github.com/couchbase/couchbase-lite-core)
 * Authentication: [*any](https://github.com/omniauth/omniauth/wiki/List-of-Strategies)
-* Language: Ruby (with jRuby and Rubinius support)
+* Language: Ruby, jRuby and Rubinius
 
 ## ACA Engine Next
 
