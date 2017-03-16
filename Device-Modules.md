@@ -129,6 +129,8 @@ NOTE:: given default values, if you send commands in the received function and t
 | remote_port | returns the port number defined in the database |
 | defaults(options_hash) | allows you to set custom default options for commands |
 | config(options_hash) | allows you to set custom processing configs |
+| set_connected_state(true|false) | overrides the default connection indicator (useful for UDP devices) |
+
 
 For the various defaults and config options see the [command processor](https://github.com/advancedcontrol/engine/blob/master/lib/orchestrator/device/processor.rb).
 
