@@ -7,6 +7,7 @@ Some of the configuration is defined in the database or in backoffice.
 
 * Transport Layer Security (TLS): Should communications be encrypted
 * UDP: Should we be stateless (UDP connections are always considered connected)
+  * Multicast IPs are automatically detected and device modules will be subscribed to the multicast group
 * Make Break: Do we want the module to disconnect when there is nothing to communicate
   * Some devices require you work this way
 
