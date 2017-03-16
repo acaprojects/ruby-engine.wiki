@@ -17,8 +17,15 @@ NOTE:: Rails 5 includes Spring, which is meant to improve load times however I f
 1. `cd ruby-engine-app`
 1. `bundle update` (to install dependencies)
 1. `rails migrate:nodes` (ensures basic DB configuration is in place)
-1. `export DISABLE_SPRING=1`
+1. `export DISABLE_SPRING=1` (this probably isn't required anymore, worthwhile just in case)
 1. `bundle exec sg` (to run the application)
+
+Once the the application is running, `ctrl-c` to quit, and you'll need to setup a domain
+
+* See the [rake task definitions](https://github.com/QuayPay/coauth/blob/couchbase-orm/lib/tasks/add_domain.rake) (worth looking at this)
+  1. Create and authority (this is the domain settings) `rake "domain:add_authority[Engine,http://localhost]"`
+  1. Add a base app - backoffice uses this `rake "domain:add_app[Backoffice,http://localhost:3000]"`
+    * NOTE:: if you should run this a few times with the different ports you might use.
 
 
 ### Setup and Control App from scratch
