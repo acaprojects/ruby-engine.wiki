@@ -13,7 +13,7 @@ If text being passed to the logger requires some string manipulation or other pr
 ```ruby
     def received(data, resolve, command)
         logger.debug {
-            cmd = "Device sent 0x#{byte_to_hex(data)}"
+            cmd = String.new("Device sent 0x#{byte_to_hex(data)}")
             cmd << " for command #{command[:name]}" if command
             cmd # return the text to be displayed if we are debugging
         }
