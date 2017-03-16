@@ -1,10 +1,10 @@
 ACA Engine user documentation
 
-1. [[Support and Management]]
-1. [[Setting up a Development Environment]]
+* [[Support and Management]]
+* [[Setting up a Development Environment]]
   1. [[Software requirements]]
   1. [[Running the development system]]
-1. [[Module Development]]
+* [[Module Development]]
   1. [[Driver Discovery]]
   1. [[Device Modules]]
   1. [[Service Modules]]
@@ -13,11 +13,11 @@ ACA Engine user documentation
   1. [[Response Tokenisation]]
   1. [[Logging and Security]]
   1. [[Devices connecting to engine]]
-1. [[Engine API]]
+* [[Engine API]]
   1. [[Extending the API]]
   1. [[Configuring Email]] - for sending emails
-1. [[User Interface Creation]]
-1. [[Production deployment]]
+* [[User Interface Creation]]
+* [[Production deployment]]
 
 
 ## Further Reading
