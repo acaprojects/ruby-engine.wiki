@@ -78,7 +78,7 @@ The expected values that should be returned by this function:
 
 | Value | Description |
 | :--- | :--- |
-| true, :success | We've finished processing this command, move on to the next |
+| true, :success (or result if not a below value)  | We've finished processing this command, move on to the next |
 | false, :retry, :failed, :fail | The command didn't have the desired result, maybe the device was busy. Please send this command again |
 | nil, :ignore | This data was not in response to our action. Continue waiting. |
 | :abort | The command failed and it should not be retried. Abort differs from success as it is logged. |
