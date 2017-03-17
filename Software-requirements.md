@@ -15,7 +15,9 @@ There are 3 primary components:
   1. `gem install bundler`
   1. `gem install rails`
   1. `gem install libuv`
+     * This requires [python 2.x](http://www.python.org/getit/) for the build process
   1. `gem install libcouchbase`
+     * This additionally requires [cmake](https://cmake.org/install/)
 
 Windows users will additionally require:
 
