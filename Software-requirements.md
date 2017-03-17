@@ -13,10 +13,10 @@ There are 3 primary components:
 1. [Libuv](http://docs.libuv.org/en/v1.x/) installation requires [python 2.x](http://www.python.org/getit/) to be installed and available on the PATH
 1. libcouchbase requires [cmake](https://cmake.org/install/)
 1. If the following commands succeed then the core ruby dependencies are installed
-  1. `gem install bundler`
-  1. `gem install rails`
-  1. `gem install libuv`
-  1. `gem install libcouchbase`
+   1. `gem install bundler`
+   1. `gem install rails`
+   1. `gem install libuv`
+   1. `gem install libcouchbase`
 
 Windows users will additionally require:
 
@@ -38,16 +38,16 @@ Windows users will additionally require:
 
 1. Install Couchbase and create a new cluster
 1. Download ElasticSearch and install the following plugins / helpers
-  1. https://github.com/mobz/elasticsearch-head 
-  1. https://github.com/couchbaselabs/elasticsearch-transport-couchbase
+   1. https://github.com/mobz/elasticsearch-head 
+   1. https://github.com/couchbaselabs/elasticsearch-transport-couchbase
 1. Configure ElasticSearch transport Couchbase
-  * https://github.com/acaprojects/ruby-engine/blob/master/db/elasticsearch.yml
+   * https://github.com/acaprojects/ruby-engine/blob/master/db/elasticsearch.yml
 1. Configure ElasticSearch
-  * Apply the template: https://github.com/acaprojects/ruby-engine/blob/master/db/es_template.json
-  * Go here for a more [detailed guide](https://github.com/acaprojects/ruby-engine/tree/master/db) on performing these operations
+   * Apply the template: https://github.com/acaprojects/ruby-engine/blob/master/db/es_template.json
+   * Go here for a more [detailed guide](https://github.com/acaprojects/ruby-engine/tree/master/db) on performing these operations
 1. XDCR (cross datacenter replicate) the data from Couchbase to ElasticSearch
-  * http://developer.couchbase.com/documentation/server/4.5/xdcr/xdcr-create.html
-  * See the ElasticSearch transport Couchbase git repo for more configuration details
+   * http://developer.couchbase.com/documentation/server/4.5/xdcr/xdcr-create.html
+   * See the ElasticSearch transport Couchbase git repo for more configuration details
 
 
 
