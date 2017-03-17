@@ -25,7 +25,7 @@ Once the the application is running, `ctrl-c` to quit, and you'll need to setup 
 * See the [rake task definitions](https://github.com/QuayPay/coauth/blob/couchbase-orm/lib/tasks/add_domain.rake) (worth looking at this)
   1. Create and authority (this is the domain settings) `rake "domain:add_authority[Engine,http://localhost]"`
   1. Add a base app - backoffice uses this `rake "domain:add_app[Backoffice,http://localhost:3000]"`
-    * NOTE:: if you should run this a few times with the different ports you might use.
+     * NOTE:: if you should run this a few times with the different ports you might use.
 
 
 ### Setup and Control App from scratch
