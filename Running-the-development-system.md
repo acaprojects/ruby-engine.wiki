@@ -17,7 +17,6 @@ NOTE:: Rails 5 includes Spring, which is meant to improve load times however I f
 1. `cd ruby-engine-app`
 1. `bundle update` (to install dependencies)
 1. `rails migrate:nodes` (ensures basic DB configuration is in place)
-1. `export DISABLE_SPRING=1` (this probably isn't required anymore, worthwhile just in case)
 1. `bundle exec sg` (to run the application)
 
 Once the the application is running, `ctrl-c` to quit, and you'll need to setup a domain
@@ -31,7 +30,7 @@ Once the the application is running, `ctrl-c` to quit, and you'll need to setup 
 ### Setup and Control App from scratch
 
 ```bash
-rails new ./engine-app --skip-active-record --skip-puma --skip-sprockets --skip-action-cable --skip-javascript --skip-turbolinks --api
+rails new ./engine-app --skip-spring --skip-active-record --skip-puma --skip-sprockets --skip-action-cable --skip-javascript --skip-turbolinks --api
 ```
 
 This will build an cut down, API only, rails application called EngineApp (we primarily use Angular for user interfaces)
