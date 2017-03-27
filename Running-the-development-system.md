@@ -30,7 +30,7 @@ Once the the application is running, `ctrl-c` to quit, and you'll need to setup 
 ### Setup and Control App from scratch
 
 ```bash
-rails new ./engine-app --skip-spring --skip-active-record --skip-puma --skip-sprockets --skip-action-cable --skip-javascript --skip-turbolinks --api
+rails new ./ruby-engine --skip-spring --skip-active-record --skip-puma --skip-sprockets --skip-action-cable --skip-javascript --skip-turbolinks --api
 ```
 
 This will build an cut down, API only, rails application called EngineApp (we primarily use Angular for user interfaces)
