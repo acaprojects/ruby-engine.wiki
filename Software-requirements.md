@@ -16,7 +16,7 @@ There are 3 primary components:
    1. `gem install bundler`
    1. `gem install rails`
    1. `gem install libuv`
-   1. `gem install libcouchbase`
+   1. `gem install libcouchbase --verbose`
 
 Windows users will additionally require:
 
