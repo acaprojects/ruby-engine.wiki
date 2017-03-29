@@ -17,6 +17,7 @@ NOTE:: Rails 5 includes Spring, which is meant to improve load times however I f
 1. `cd ruby-engine-app`
 1. `bundle update` (to install dependencies)
 1. `rails migrate:nodes` (ensures basic DB configuration is in place)
+   * Edit `config/couchbase.yml` if you did not use the default bucket in couchbase
 1. `bundle exec sg` (to run the application)
 
 Once the the application is running, `ctrl-c` to quit, and you'll need to setup a domain
