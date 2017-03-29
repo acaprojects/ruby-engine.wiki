@@ -44,7 +44,7 @@ Current release. Re-architectured for performance and scalability.
 
 Engine V1 and V2 are 100% compatible at both a driver and database level.
 
-## ACA Engine v2 (2017 - ...)
+## ACA Engine v2 (2017 - 2024)
 
 Improved reactors, database adaptors and more flexible multi-node scaling, among other features.
 
