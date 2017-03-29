@@ -9,7 +9,7 @@ There are 3 primary components:
 
 ## Engine Requirements
 
-1. [Ruby Installation](https://www.ruby-lang.org/en/documentation/installation/)
+1. [Ruby Installation](https://www.ruby-lang.org/en/documentation/installation/) - I prefer https://rvm.io/ on unix OS's
 1. [Libuv](http://docs.libuv.org/en/v1.x/) installation requires [python 2.x](http://www.python.org/getit/) to be installed and available on the PATH
 1. libcouchbase requires [cmake](https://cmake.org/install/)
 1. If the following commands succeed then the core ruby dependencies are installed
