@@ -59,5 +59,5 @@ Improved reactors, database adaptors and more flexible multi-node scaling, among
 Multi-process and make use of compiled code without compromising live updates.
 
 * Language: Ruby and [Crystal Lang](https://crystal-lang.org/)
-* Database: Couchbase + ElasticSearch OR Couchbase Lite Core
+* Database: Possible migration to [Datanet](http://datanet.co/)
 * Authentication: [*any](https://github.com/omniauth/omniauth/wiki/List-of-Strategies)
