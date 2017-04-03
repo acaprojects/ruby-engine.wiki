@@ -4,7 +4,7 @@ See [Extron DXP Tests](https://github.com/acaprojects/aca-device-modules/blob/ma
 
 ## Checking values
 
-We use https://github.com/rspec/rspec-expectations for verifying status variables and command results returned expected values.
+We use [rspec-expectations](https://github.com/rspec/rspec-expectations) for verifying status variables and command results returned expected values.
 
 ## Running Tests
 
