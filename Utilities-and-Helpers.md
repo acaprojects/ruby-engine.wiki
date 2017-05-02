@@ -135,7 +135,7 @@ class SnmpClient
     # This is called directly after on_load.
     # Middleware is not available until connected
     def connected
-        @proxy = Protocols::Snmp.new(self)
+        proxy = Protocols::Snmp.new(self)
         @client = NETSNMP::Client.new({
             proxy: proxy, version: "2c",
             community: "public"
@@ -154,7 +154,9 @@ class SnmpClient
     protected
 
     def received(data, resolve, command)
-        @proxy.receive(data)
+        # return the data which resolves the request promise.
+        # the proxy uses fibers to provide this to the NETSNMP client
+        data
     end
 end
 ```
