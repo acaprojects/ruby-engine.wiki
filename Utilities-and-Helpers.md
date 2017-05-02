@@ -116,6 +116,50 @@ class HttpClient
 end
 ```
 
+
+### SNMP
+
+Provides an evented IO proxy for [ruby-netsnmp](https://github.com/swisscom/ruby-netsnmp)
+
+```ruby
+require 'protocols/snmp'
+
+class SnmpClient
+    include ::Orchestrator::Constants
+    udp_port 161
+
+    def on_unload
+        @client.close
+    end
+
+    # This is called directly after on_load.
+    # Middleware is not available until connected
+    def connected
+        @proxy = Protocols::Snmp.new(self)
+        @client = NETSNMP::Client.new({
+            proxy: proxy, version: "2c",
+            community: "public"
+        })
+    end
+
+    def query_something
+        self[:status] = @client.get(oid: '1.3.6.1.2.1.1.1.0')
+    end
+
+    def set_something(val)
+        @client.set('1.3.6.1.2.1.1.3.0', value: val)
+        self[:something] = val
+    end
+
+    protected
+
+    def received(data, resolve, command)
+        @proxy.receive(data)
+    end
+end
+```
+
+
 ### Wake on Lan
 
 Wake on lan is available to drivers of all types
