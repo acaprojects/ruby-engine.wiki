@@ -1,6 +1,10 @@
 Tests describe the behaviour of a driver and can be used to help with development. They are also useful in describing the intended usage of a driver.
 
-See [Extron DXP spec](https://github.com/acaprojects/aca-device-modules/blob/master/modules/extron/switcher/dxp_spec.rb) for example usage
+See for example usage
+
+* [Extron DXP spec](https://github.com/acaprojects/aca-device-modules/blob/master/modules/extron/switcher/dxp_spec.rb)
+* [Denon BluRay spec](https://github.com/acaprojects/aca-device-modules/blob/master/modules/denon/bluray/dn500bd_spec.rb)
+
 
 ## Checking values
 
