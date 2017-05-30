@@ -24,4 +24,5 @@ There is a rake task where you can specify the file containing the driver spec. 
 | temporary_disconnect |  | emulates a connection drop followed by re-establishment |
 | device_offline |  | emulates a connection drop where communications have failed to be re-established |
 | device_online |  | emulates connection re-establishment. Should only be called after a `device_offline` |
-| wait_tick |  | pauses the test for one tick of the event loop |
+| wait_tick | times = 1 | resumes the test after the specified number of ticks through the event loop |
+| wait | milliseconds | resumes the test after waiting the specified amount of time |
