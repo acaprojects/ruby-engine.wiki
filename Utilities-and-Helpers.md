@@ -161,6 +161,41 @@ class SnmpClient
 end
 ```
 
+### SOAP Services
+
+Probably the easiest way to use these services at the moment via a Logic module.
+There are a number of supported ruby gems:
+
+* https://github.com/savonrb/savon
+* https://github.com/unwire/handsoap
+
+#### Savon usage:
+
+```ruby
+
+# Ensure we are not blocking the IO reactor loop
+require 'httpi/adapter/libuv'
+require 'savon'
+HTTPI.adapter = :libuv
+
+# Make requests as per the savon documentation
+client = Savon.client(wsdl: 'https://aca.im/service.wsdl')
+logger.debug { "Available operations: #{client.operations}" }
+
+```
+
+#### Handsoap usage:
+
+```ruby
+
+# Ensure we are not blocking the IO reactor loop
+require 'handsoap/http/drivers/libuv_driver'
+Handsoap.http_driver = :libuv
+
+# Make requests as per the handsoap documentation
+
+```
+
 
 ### Wake on Lan
 
