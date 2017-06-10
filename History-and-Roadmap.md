@@ -25,7 +25,7 @@ ACA Control drivers would run on ACA Engine, however there was no direct data mi
 
 ## ACA Engine v1 (2014 - 2018)
 
-Current release. Re-architectured for performance and scalability.
+Re-architectured for performance and scalability.
 
 * Reactor per CPU core + thread pool
 * Database: Couchbase + ElasticSearch
@@ -46,7 +46,7 @@ Engine V1 and V2 are 100% compatible at both a driver and database level.
 
 ## ACA Engine v2 (2017 - 2024)
 
-Improved reactors, database adaptors and more flexible multi-node scaling, among other features.
+Current release. Improved reactors, database adaptors and more flexible multi-node scaling, among other features.
 
 * Reactor per CPU core + first class [fibers](https://en.wikipedia.org/wiki/Fiber_(computer_science))
   * Thread pool remains only as a tool for drivers
