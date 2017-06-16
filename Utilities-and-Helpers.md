@@ -214,3 +214,21 @@ wake_device(mac_address_string)
 # You can define a VLan gateway for a directed broadcast (most common in enterprise)
 wake_device(mac_address_string, '192.168.3.1')
 ```
+
+
+### CRC Checks
+
+[github project](https://github.com/dearblue/ruby-crc) and [supported crc checks](https://github.com/dearblue/ruby-crc/blob/master/lib/crc/_modules.rb)
+
+* `gem install crc`
+
+Usage
+
+```ruby
+
+require 'crc'
+crc = CRC::CRC16_CCITT.new
+crc.update "\x12\x34\x56\x78\x90"
+crc.digest # => "ca"
+
+```
