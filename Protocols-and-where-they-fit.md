@@ -13,6 +13,7 @@
 These are protocols commonly encountered when interfacing with core building infrastructure (Access control, environment control, alarms)
 
 * [BACnet](http://www.bacnet.org/) - [Engine support](https://github.com/acaprojects/ruby-bacnet)
+  * [BACnet4J](https://github.com/infiniteautomation/BACnet4J) java implementation
 * [LonWorks](http://www.echelon.com/)
   * [Protocol spec](http://www.enerlon.com/JobAids/Lontalk%20Protocol%20Spec.pdf)
 * [KNX](https://www.knx.org/) - [Engine support](https://github.com/acaprojects/ruby-knx)
