@@ -5,6 +5,7 @@
   * [OpENer](https://github.com/EIPStackGroup/OpENer) is an open source implementation of EtherNet/IP
 * [Modbus](http://www.modbus.org/)
   * [rmodbus](https://github.com/rmodbus/rmodbus) is a ruby implementation of Modbus
+* [PROFINET](http://www.profibus.com/nc/download/specifications-standards/downloads/profinet-io-specification/display/) ethernet adaption of fieldbus / profibus
 
 
 ## Base Building
