@@ -1,0 +1,27 @@
+## Industrial Control
+
+* [EtherNet/IP](https://www.odva.org/Technology-Standards/EtherNet-IP/Overview)
+  * [Common Industrial Protocol](https://www.odva.org/Technology-Standards/Common-Industrial-Protocol-CIP/Overview) (CIP) is one layer in this stack
+  * [OpENer](https://github.com/EIPStackGroup/OpENer) is an open source implementation of EtherNet/IP
+* [Modbus](http://www.modbus.org/)
+  * [rmodbus](https://github.com/rmodbus/rmodbus) is a ruby implementation of Modbus
+
+
+## Base Building
+
+These are protocols commonly encountered when interfacing with core building infrastructure (Access control, environment control, alarms)
+
+* [BACnet](http://www.bacnet.org/) - [Engine support](https://github.com/acaprojects/ruby-bacnet)
+* [LonWorks](http://www.echelon.com/)
+  * [Protocol spec](http://www.enerlon.com/JobAids/Lontalk%20Protocol%20Spec.pdf)
+* [KNX](https://www.knx.org/) - [Engine support](https://github.com/acaprojects/ruby-knx)
+* [OPC Classic](https://opcfoundation.org/about/opc-technologies/opc-classic/)
+* [OPC UA](https://opcfoundation.org/about/opc-technologies/opc-ua/)
+  * [Open source implementations](https://github.com/OPCFoundation/)
+
+
+## Lighting
+
+* [KNX](https://github.com/acaprojects/aca-device-modules/blob/master/modules/knx/baos_lighting.rb)
+* [CBus](https://github.com/acaprojects/aca-device-modules/tree/master/modules/clipsal)
+* [Dynalite](https://github.com/acaprojects/aca-device-modules/tree/master/modules/philips)
