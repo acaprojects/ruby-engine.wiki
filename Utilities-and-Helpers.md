@@ -78,6 +78,12 @@ Constructs [KNX standard](https://en.wikipedia.org/wiki/KNX_(standard)) datagram
 
 For more information see: https://github.com/acaprojects/ruby-knx
 
+### BACnet
+
+Constructs [BACnet](http://www.bacnet.org/) datagrams that make it easy to communicate with devices on BACnet networks.
+
+For more information see: https://github.com/acaprojects/ruby-bacnet
+
 ### OAuth
 
 For secure delegated access to services that implement it see [wikipedia for details](https://en.wikipedia.org/wiki/OAuth)
