@@ -16,7 +16,7 @@ These are protocols commonly encountered when interfacing with core building inf
   * [BACnet4J](https://github.com/infiniteautomation/BACnet4J) java implementation
 * [LonWorks](http://www.echelon.com/)
   * [Protocol spec](http://www.enerlon.com/JobAids/Lontalk%20Protocol%20Spec.pdf)
-* [KNX](https://www.knx.org/) - [Engine support](https://github.com/acaprojects/ruby-knx)
+* [KNX](https://www.knx.org/) also known as EIBnet/IP or KNXnet/IP - [Engine support](https://github.com/acaprojects/ruby-knx)
   * [knx.net](https://github.com/lifeemotions/knx.net) C# implementation
 * [OPC Classic](https://opcfoundation.org/about/opc-technologies/opc-classic/)
 * [OPC UA](https://opcfoundation.org/about/opc-technologies/opc-ua/)
