@@ -28,3 +28,4 @@ These are protocols commonly encountered when interfacing with core building inf
 * [KNX](https://github.com/acaprojects/aca-device-modules/blob/master/modules/knx/baos_lighting.rb)
 * [CBus](https://github.com/acaprojects/aca-device-modules/tree/master/modules/clipsal)
 * [Dynalite](https://github.com/acaprojects/aca-device-modules/tree/master/modules/philips)
+* [DALI](https://github.com/acaprojects/aca-device-modules/blob/master/modules/dali/dali-commands.pdf)
