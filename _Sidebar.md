@@ -4,6 +4,7 @@
   1. [[Running the development system]]
 * [[Module Development]]
   1. [[Driver Discovery]]
+  1. [[SSH Modules]]
   1. [[Device Modules]]
   1. [[Service Modules]]
   1. [[Logic Modules]]
