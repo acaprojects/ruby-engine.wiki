@@ -1,11 +1,8 @@
 SSH modules interface with devices or servers that communicate using the SSH 1.99/2.0 protocol. SSH 1.x is considered obsolete due to inherent security flaws and not supported.
 
-SSH modules are similar to [[Device Modules]] with two major differences:
+SSH modules are similar to [[Device Modules]] with an additional `exec` function, where supported by the remote. Unfortunately most AV devices seem to only support interactive shell, which is akin to telnet.
 
-1. There is no common `received` function
-2. There is no `send` function
-
-## Sending a Request
+## Sending an exec request
 
 Requests are sent using the `exec` function. There are two modes of operation, depending on how much response data is required and requests can be performed in parallel.
 
@@ -60,7 +57,7 @@ status.value # => {exit_code: 137, exit_signal: 9}
 
 ```
 
-## Request Options
+## Exec request options
 
 | Option | Default Value | Description |
 | :--- | :--- | :--- |
