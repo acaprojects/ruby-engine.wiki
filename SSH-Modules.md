@@ -4,7 +4,7 @@ SSH modules are similar to [[Device Modules]] with an additional `exec` function
 
 ## Sending an exec request
 
-Requests are sent using the `exec` function. There are two modes of operation, depending on how much response data is required and requests can be performed in parallel.
+If supported requests can be sent using the `exec` function. There are two modes of operation, depending on how much response data is required and requests can be performed in parallel.
 
 ```ruby
 # =================
