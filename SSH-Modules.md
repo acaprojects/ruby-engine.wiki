@@ -2,6 +2,29 @@ SSH modules interface with devices or servers that communicate using the SSH 1.9
 
 SSH modules are similar to [[Device Modules]] with an additional `exec` function, where supported by the remote. Unfortunately most AV devices seem to only support interactive shell, which is akin to telnet.
 
+## Authentication
+
+Supports the following authentication methods:
+* none
+* public key
+* password
+
+These settings must be defined in the JSON settings (dependency or driver instance) and would typically look like:
+
+```javascript
+{
+    "ssh": {
+        "username":  "account_name",
+        "$password": "password",      // $ sign will encrypt the password and/or private key
+        "$key_data": "-----BEGIN RSA PRIVATE KEY-----
+MIIEogIBAAKCAQEAqccvUza8FCinI4X8HSiXwIqQN6TGvcNBJnjPqGJxlstq1IfU
+kFa3S9eJl+CBkyjfvJ5ggdLN0S2EuGWwc/bdE3LKOWX8F15tFP0=
+-----END RSA PRIVATE KEY-----"
+    }
+}
+```
+
+
 ## Sending an exec request
 
 If supported requests can be sent using the `exec` function. There are two modes of operation, depending on how much response data is required and requests can be performed in parallel.
