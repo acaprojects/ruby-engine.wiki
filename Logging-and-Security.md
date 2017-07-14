@@ -97,3 +97,17 @@ i.e. `Browser (user: Bob) -> LogicModule.do_something_weird -> Display.reset_to_
 If Bob is a regular user and the `reset_to_factory_new` function is protected then `reset_to_factory_new` will not be executed.
 
 Finally all system access is logged and saved for a few months to make it fairly easy to track down bad actors within an organisation.
+
+### Secure Settings
+
+Passwords often need to be stored in the database for accessing secure devices. To have a setting stored securely, you enter the key with a `$` sign prefix.
+
+```javascript
+{
+    "$password": "secret"
+}
+```
+
+once saved, the setting is encrypted with 256bit [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard) using [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) ciphers to prevent tampering
+
+You can review the code here: https://github.com/acaprojects/ruby-engine/blob/master/lib/orchestrator/encryption.rb
