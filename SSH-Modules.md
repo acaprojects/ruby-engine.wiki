@@ -15,11 +15,8 @@ These settings must be defined in the JSON settings (dependency or driver instan
 {
     "ssh": {
         "username":  "account_name",
-        "$password": "password",      // $ sign will encrypt the password and/or private key
-        "$key_data": "-----BEGIN RSA PRIVATE KEY-----
-MIIEogIBAAKCAQEAqccvUza8FCinI4X8HSiXwIqQN6TGvcNBJnjPqGJxlstq1IfU
-kFa3S9eJl+CBkyjfvJ5ggdLN0S2EuGWwc/bdE3LKOWX8F15tFP0=
------END RSA PRIVATE KEY-----"
+        "$password": "password", // $ sign will encrypt the password and/or private key
+        "$key_data": "-----BEGIN RSA PRIVATE KEY-----\nMIIEogIBAAKCAQEAqccvUza8FCinI4X8HSiXwIqQN6TGvcNBJnjPqGJxlstq1IfU\nkFa3S9eJl+CBkyjfvJ5ggdLN0S2EuGWwc/bdE3LKOWX8F15tFP0=\n-----END RSA PRIVATE KEY-----"
     }
 }
 ```
