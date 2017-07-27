@@ -54,6 +54,11 @@ Current release. Improved reactors, database adaptors and more flexible multi-no
 * Authentication: [*any](https://github.com/omniauth/omniauth/wiki/List-of-Strategies)
 * Language: Ruby, jRuby and Rubinius
 
+### Testing and Interactive debugging in the browser
+
+![Testing and Debugging](https://user-images.githubusercontent.com/368013/28649530-e6ecf98c-72b8-11e7-86d8-1977aef69007.png)
+
+
 ## ACA Engine Next
 
 Multi-process and make use of compiled code without compromising live updates.
