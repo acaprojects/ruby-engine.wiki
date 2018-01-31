@@ -41,11 +41,12 @@ class WebsocketClient
     include ::Orchestrator::Constants
     include ::Orchestrator::Transcoder
 
+    # use port 443 for wss://
     tcp_port 80
     wait_response false
 
     def connected
-        new_websocket_client
+        @ws = Protocols::Websocket.new(self, "ws://#{remote_address}/path/to/ws/endpoint")
     end
 
     # ====================
@@ -56,8 +57,8 @@ class WebsocketClient
     def on_open
     end
 
+    # Process request here
     def on_message(raw_string)
-        # Process request here
         request = JSON.parse(raw_string)
         # ...
     end
@@ -98,10 +99,6 @@ class WebsocketClient
     end
 
     protected
-
-    def new_websocket_client
-        @ws = Protocols::Websocket.new(self, "ws://#{remote_address}/path/to/ws/endpoint")
-    end
 
     def received(data, resolve, command)
         @ws.parse(data)
