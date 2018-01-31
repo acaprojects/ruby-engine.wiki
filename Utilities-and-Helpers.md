@@ -41,12 +41,16 @@ class WebsocketClient
     include ::Orchestrator::Constants
     include ::Orchestrator::Transcoder
 
-    # use port 443 for wss://
     tcp_port 80
     wait_response false
 
     def connected
-        @ws = Protocols::Websocket.new(self, "ws://#{remote_address}/path/to/ws/endpoint")
+        new_websocket_client
+    end
+
+    def disconnected
+        # clear the keepalive ping
+        schedule.clear
     end
 
     # ====================
@@ -55,12 +59,23 @@ class WebsocketClient
 
     # websocket ready
     def on_open
+        schedule.every('30s') do
+            @ws.ping('keepalive')
+        end
     end
 
-    # Process request here
     def on_message(raw_string)
+        # Process request here
         request = JSON.parse(raw_string)
         # ...
+    end
+
+    def on_ping(payload)
+        # optional
+    end
+
+    def on_pong(payload)
+        # optional
     end
 
     # connection is closing
@@ -100,12 +115,15 @@ class WebsocketClient
 
     protected
 
+    def new_websocket_client
+        @ws = Protocols::Websocket.new(self, "ws://#{remote_address}/path/to/ws/endpoint")
+    end
+
     def received(data, resolve, command)
         @ws.parse(data)
         :success
     end
 end
-
 
 ```
 
